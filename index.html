@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karikaturnica - Шаржове и Карикатури по Поръчка</title>
+    <meta name="description"
+        content="Превърнете любимите си моменти в забавни и незабравими карикатури. Поръчайте онлайн бързо и лесно.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo_final.png" alt="Karikaturnica" class="nav-logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#how-it-works">Как работи</a></li>
+                <li><a href="templates.html" style="color: var(--primary); font-weight: 700;">Готови Фонове</a></li>
+                <li><a href="#gallery">Галерия</a></li>
+                <li><a href="#reviews">Отзиви</a></li>
+                <li><a href="#faq">Въпроси</a></li>
+            </ul>
+            <a href="order.html" class="btn btn-primary nav-cta">Поръчай Сега</a>
+            <button class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text fade-in-up">
+                <h1>Превърнете снимките си в <span class="text-gradient">Изкуство</span></h1>
+                <p>Уникални ръчно рисувани дигитални карикатури и шаржове. Перфектният подарък за всеки повод.</p>
+                <div class="hero-buttons">
+                    <a href="order.html" class="btn btn-primary btn-lg">Започни Поръчка <i
+                            data-lucide="arrow-right"></i></a>
+                    <a href="#gallery" class="btn btn-outline btn-lg">Разгледай Галерия</a>
+                </div>
+                <div class="trust-badges">
+                    <div class="badge"><i data-lucide="check-circle"></i> Бърза изработка</div>
+                    <div class="badge"><i data-lucide="check-circle"></i> Преглед преди печат</div>
+                    <div class="badge"><i data-lucide="check-circle"></i> 100% Уникалност</div>
+                </div>
+            </div>
+            <div class="hero-image fade-in-delayed">
+                <!-- Placeholder for Hero Image - In real app, this would be a collage of caricatures -->
+                <div class="floating-cards">
+                    <div class="card card-1">
+                        <img src="images/17.png" alt="Sample Caricature">
+                    </div>
+                    <div class="card card-2">
+                        <img src="images/10.png" alt="Sample Caricature">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-glow"></div>
+    </header>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Как става магията?</h2>
+                <p>Само в 3 лесни стъпки получавате своята мечтаната карикатура.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card reveal-on-scroll">
+                    <div class="step-icon"><i data-lucide="upload-cloud"></i></div>
+                    <h3>1. Качете Снимки</h3>
+                    <p>Изпратете ни снимки на лицата, които искате да нарисуваме. Колкото по-ясни, толкова по-добре!</p>
+                </div>
+                <div class="step-card reveal-on-scroll" style="transition-delay: 100ms;">
+                    <div class="step-icon"><i data-lucide="pen-tool"></i></div>
+                    <h3>2. Ние Рисуваме</h3>
+                    <p>Нашите талантливи художници създават дигитална карикатура с внимание към всеки детайл и идея.</p>
+                </div>
+                <div class="step-card reveal-on-scroll" style="transition-delay: 200ms;">
+                    <div class="step-icon"><i data-lucide="gift"></i></div>
+                    <h3>3. Одобрение и Печат</h3>
+                    <p>Получавате преглед за одобрение. След това ние принтираме и рамкираме или изпращаме файла.</p>
+                </div>
+            </div>
+
+            <div class="video-container reveal-on-scroll"
+                style="margin-top: 60px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                <h3 class="center" style="margin-bottom: 20px;">Вижте процеса на създаване</h3>
+                <video controls poster="images/video_cover.jpg"
+                    style="width:100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-xl);">
+                    <source src="images/Process.mp4" type="video/mp4">
+                    Вашият браузър не поддържа видео.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section bg-light">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Нашите Последни Творби</h2>
+                <p>Разгледайте част от щастливите усмивки, които създадохме.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-on-scroll">
+                    <img src="images/13.png" alt="Caricature Work">
+                </div>
+                <div class="gallery-item reveal-on-scroll" style="transition-delay: 100ms;">
+                    <img src="images/14.png" alt="Caricature Work">
+                </div>
+                <div class="gallery-item reveal-on-scroll" style="transition-delay: 200ms;">
+                    <img src="images/15.png" alt="Caricature Work">
+                </div>
+                <div class="gallery-item reveal-on-scroll" style="transition-delay: 300ms;">
+                    <img src="images/16.png" alt="Caricature Work">
+                </div>
+                <div class="gallery-item reveal-on-scroll" style="transition-delay: 400ms;">
+                    <img src="images/18.png" alt="Caricature Work">
+                </div>
+                <div class="gallery-item reveal-on-scroll" style="transition-delay: 500ms;">
+                    <img src="images/19.png" alt="Caricature Work">
+                </div>
+                <div class="gallery-item reveal-on-scroll" style="transition-delay: 600ms;">
+                    <img src="images/gallery_new_1.jpg" alt="Caricature Work">
+                </div>
+                <div class="gallery-item reveal-on-scroll" style="transition-delay: 700ms;">
+                    <img src="images/gallery_new_2.jpg" alt="Caricature Work">
+                </div>
+            </div>
+            <div class="center" style="margin-top: 30px;">
+                <a href="order.html" class="btn btn-outline">Поръчай Своята <i data-lucide="arrow-right"></i></a>
+            </div>
+
+            <!-- Why Choose Us / Features -->
+            <section class="section" style="background: white;">
+                <div class="container">
+                    <div class="section-header center">
+                        <h2 class="text-gradient" style="font-size: 3.5rem; margin-bottom: 60px;">Защо да изберете
+                            Карикатурница?</h2>
+                    </div>
+
+                    <div class="features-container">
+                        <div class="feature-content reveal-on-scroll">
+                            <ul class="feature-list">
+                                <li>
+                                    <div class="f-icon"><i data-lucide="smile"></i></div>
+                                    <div>
+                                        <h4>Персонализиран Сюжет</h4>
+                                        <p>Всяка карикатура е с уникален сюжет, измислен специално за вас.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="f-icon"><i data-lucide="monitor"></i></div>
+                                    <div>
+                                        <h4>Висока Резолюция</h4>
+                                        <p>Изработка с кристално качество, подходящо за печат във всякакъв размер.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="f-icon"><i data-lucide="clock"></i></div>
+                                    <div>
+                                        <h4>Експресна Поръчка</h4>
+                                        <p>Възможност за експресна изработка до 24 или 48 часа.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="feature-image reveal-on-scroll">
+                            <img src="images/25.png" alt="Process details" class="rounded-image">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="container center" style="margin-bottom: 50px;">
+            <h2 class="text-gradient">Какво казват хората</h2>
+            <p>Над 1000+ доволни клиенти в Instagram. Ето някои от тях:</p>
+        </div>
+
+        <div class="marquee-container">
+            <!-- Review Track (Duplicated content for infinite scroll) -->
+            <div class="marquee-track">
+                <!-- Set 1 -->
+                <div class="review-card"><img src="images/reviews/review1.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review2.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review3.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review4.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review5.png" alt="Client Review"></div>
+                <!-- Set 2 (Duplicate) -->
+                <div class="review-card"><img src="images/reviews/review1.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review2.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review3.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review4.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review5.png" alt="Client Review"></div>
+                <!-- Set 3 (Duplicate for wider screens) -->
+                <div class="review-card"><img src="images/reviews/review1.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review2.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review3.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review4.png" alt="Client Review"></div>
+                <div class="review-card"><img src="images/reviews/review5.png" alt="Client Review"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Често Задавани Въпроси</h2>
+                <p>Ето отговори на всичко, което може би те вълнува.</p>
+            </div>
+
+            <div class="faq-container">
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Какво става ако снимките ми са лоши?
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>В случай, че снимките не са подходящи – ще се свържем с теб и ще поискаме други снимки. Ние
+                            държим на качеството!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Мога ли да поискам промени след финалния вариант?
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Да — правим до 1 малка корекция безплатно (цвят, дреха, дребен детайл). По-големи промени,
+                            изискващи редизайн или ново рисуване, се таксуват допълнително според работата.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Можеш ли да добавиш предмети, текстове или специфични детайли?
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Можем всичко! Просто го опишете в полето за идея.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Ще прилича ли карикатурата реално на човека?
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Да – това е основният ни фокус. Работим върху лицата с много внимание, за да уловим емоцията,
+                            характера и индивидуалните черти.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        За какви поводи е подходяща карикатурата?
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Карикатурата е от онези подаръци, които винаги уцелват момента. Най-често се поръчва за:
+                            рожден ден, годишнина, сватба или годеж, новородено, подарък за колега/шеф,
+                            абитуриент/студент, Коледа, Свети Валентин или "просто така".</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Как се изработва карикатурата?
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Процесът е прецизен: 1. Получаваме снимките и идеята. 2. Избираме най-подходящите кадри. 3.
+                            Създаваме композицията. 4. Работа върху лицата (най-важната част!). 5. Изграждаме фона и
+                            детайлите. 6. Правим финални корекции и ви я изпращаме за преглед.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container center">
+            <h2 class="text-white">Готови ли сте да зарадвате любим човек?</h2>
+            <p class="text-white-dim">Поръчайте днес и вземете безплатна доставка за поръчки над 100 лв.</p>
+            <a href="order.html" class="btn btn-primary btn-xl">Поръчай Своята Карикатура</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Karikaturnica.</h3>
+                <p>Създаваме усмивки чрез изкуство.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Връзки</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Начало</a></li>
+                    <li><a href="order.html">Поръчка</a></li>
+                    <li><a href="#">Общи условия</a></li>
+                    <li><a href="#">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакти</h4>
+                <p>Email: hello@karikaturnica.shop</p>
+                <p>Phone: +359 888 123 456</p>
+            </div>
+        </div>
+        <div class="footer-bottom center">
+            <p>&copy; 2026 Karikaturnica. Всички права запазени.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

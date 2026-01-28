@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Готови Фонове - Karikaturnica</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="templates.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar solid-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo_final.png" alt="Karikaturnica" class="nav-logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#how-it-works">Как работи</a></li>
+                <li><a href="templates.html" class="active">Готови Фонове</a></li>
+                <li><a href="index.html#gallery">Галерия</a></li>
+                <li><a href="index.html#reviews">Отзиви</a></li>
+            </ul>
+            <a href="order.html" class="btn btn-primary nav-cta">Поръчай Индивидуална</a>
+            <button class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="templates-hero">
+        <div class="container center">
+            <h1 class="fade-in-up">Изберете <span class="text-gradient">Идеален Фон</span></h1>
+            <p class="fade-in-up" style="animation-delay: 0.1s;">Спестете време и пари с нашите премиум готови дизайни.
+                <br>Перфектният подарък за Свети Валентин и други поводи.
+            </p>
+        </div>
+    </header>
+
+    <!-- Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="cat-btn active" data-category="valentine">Свети Валентин ❤️</button>
+                <button class="cat-btn" data-category="birthday">Рожден Ден 🎂 (Скоро)</button>
+                <button class="cat-btn" data-category="wedding">Сватба 💍 (Скоро)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Templates Grid -->
+    <section class="templates-display">
+        <div class="container">
+            <!-- Valentine Grid -->
+            <div class="templates-grid active" id="grid-valentine">
+                <!-- Items will be injected here or hardcoded -->
+                <!-- Item 1 -->
+                <div class="template-card reveal-on-scroll"
+                    onclick="openOrderModal('images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 2, 2026, 09_14_02 PM.png', 'Романтична Вечеря')">
+                    <div class="card-image">
+                        <img src="images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 2, 2026, 09_14_02 PM.png"
+                            alt="Design">
+                        <div class="overlay">
+                            <span class="btn btn-primary btn-sm">Избери Този Дизайн</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Романтична Вечеря</h3>
+                        <span class="price">40 EUR</span>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="template-card reveal-on-scroll"
+                    onclick="openOrderModal('images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 01_19_39 PM.png', 'Любовна Магия')">
+                    <div class="card-image">
+                        <img src="images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 01_19_39 PM.png"
+                            alt="Design">
+                        <div class="overlay">
+                            <span class="btn btn-primary btn-sm">Избери Този Дизайн</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Любовна Магия</h3>
+                        <span class="price">40 EUR</span>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="template-card reveal-on-scroll"
+                    onclick="openOrderModal('images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 01_34_43 PM.png', 'Завинаги Заедно')">
+                    <div class="card-image">
+                        <img src="images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 01_34_43 PM.png"
+                            alt="Design">
+                        <div class="overlay">
+                            <span class="btn btn-primary btn-sm">Избери Този Дизайн</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Завинаги Заедно</h3>
+                        <span class="price">40 EUR</span>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="template-card reveal-on-scroll"
+                    onclick="openOrderModal('images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 01_45_40 PM.png', 'Сърце в Сърце')">
+                    <div class="card-image">
+                        <img src="images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 01_45_40 PM.png"
+                            alt="Design">
+                        <div class="overlay">
+                            <span class="btn btn-primary btn-sm">Избери Този Дизайн</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Сърце в Сърце</h3>
+                        <span class="price">40 EUR</span>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="template-card reveal-on-scroll"
+                    onclick="openOrderModal('images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 03_01_59 PM.png', 'Влюбена Двойка')">
+                    <div class="card-image">
+                        <img src="images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 03_01_59 PM.png"
+                            alt="Design">
+                        <div class="overlay">
+                            <span class="btn btn-primary btn-sm">Избери Този Дизайн</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Влюбена Двойка</h3>
+                        <span class="price">40 EUR</span>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="template-card reveal-on-scroll"
+                    onclick="openOrderModal('images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 12_06_32 PM.png', 'Празнична Наздравица')">
+                    <div class="card-image">
+                        <img src="images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 12_06_32 PM.png"
+                            alt="Design">
+                        <div class="overlay">
+                            <span class="btn btn-primary btn-sm">Избери Този Дизайн</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Празнична Наздравица</h3>
+                        <span class="price">40 EUR</span>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="template-card reveal-on-scroll"
+                    onclick="openOrderModal('images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 12_06_40 PM.png', 'Танц на Любовта')">
+                    <div class="card-image">
+                        <img src="images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 12_06_40 PM.png"
+                            alt="Design">
+                        <div class="overlay">
+                            <span class="btn btn-primary btn-sm">Избери Този Дизайн</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Танц на Любовта</h3>
+                        <span class="price">40 EUR</span>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="template-card reveal-on-scroll"
+                    onclick="openOrderModal('images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 12_07_19 PM.png', 'Рози и Вино')">
+                    <div class="card-image">
+                        <img src="images/Готови Фонове/Свети Валентин/ChatGPT Image Jan 9, 2026, 12_07_19 PM.png"
+                            alt="Design">
+                        <div class="overlay">
+                            <span class="btn btn-primary btn-sm">Избери Този Дизайн</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Рози и Вино</h3>
+                        <span class="price">40 EUR</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Ordering -->
+    <div id="orderModal" class="modal-backdrop">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeOrderModal()"><i data-lucide="x"></i></button>
+
+            <div class="modal-grid">
+                <!-- Left: Image Preview -->
+                <div class="modal-preview">
+                    <img id="modalImg" src="" alt="Selected Design">
+                    <div class="modal-price-tag">
+                        Цена: 40 EUR
+                    </div>
+                </div>
+
+                <!-- Right: Form -->
+                <div class="modal-form-container">
+                    <h2>Поръчай този дизайн</h2>
+                    <p class="modal-subtitle" id="modalTitle">Дизайн #1</p>
+
+                    <form id="templateOrderForm">
+                        <div class="form-group">
+                            <label class="label">Качете Снимки (Лица)</label>
+                            <div class="mini-upload" id="miniDropZone">
+                                <i data-lucide="upload"></i> <span>Избери файлове</span>
+                                <input type="file" multiple accept="image/*" id="modalFileInput" hidden required>
+                            </div>
+                            <div id="modalFileList" class="file-list-em"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="label">Име и Фамилия</label>
+                            <input type="text" name="name" class="text-input" placeholder="Вашето име" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="label">Телефон</label>
+                            <input type="tel" name="phone" class="text-input" placeholder="088..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="label">Адрес за доставка (Еконт/Спиди)</label>
+                            <textarea name="address" class="text-area-small" placeholder="Офис или адрес..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg full-width">Поръчай Сега (40 EUR)</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container center">
+            <p>&copy; 2026 Karikaturnica.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="templates.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

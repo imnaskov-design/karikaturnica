@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поръчка - Karikaturnica</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+
+<body>
+
+    <!-- Simplified Nav for Checkout -->
+    <nav class="navbar solid-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Karikatur<span class="highlight">nica</span>.</a>
+            <a href="index.html" class="back-link"><i data-lucide="arrow-left"></i> Назад към сайта</a>
+        </div>
+    </nav>
+
+    <main class="order-main">
+        <div class="container order-container">
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 20%;"></div>
+                </div>
+                <div class="steps-indicator">
+                    <div class="step active" data-step="1">1. Стил</div>
+                    <div class="step" data-step="2">2. Детайли</div>
+                    <div class="step" data-step="3">3. Идея</div>
+                    <div class="step" data-step="4">4. Снимки</div>
+                    <div class="step" data-step="5">5. Край</div>
+                </div>
+            </div>
+
+            <!-- Wizard Form -->
+            <form id="orderForm" class="wizard-form">
+
+                <!-- Step 0: Order Type Selection -->
+                <div class="form-step active" id="step0">
+                    <h2 class="step-title">Какво ще поръчвате?</h2>
+                    <p class="step-desc">Изберете тип на карикатурата:</p>
+
+                    <div class="selection-grid">
+                        <label class="selection-card" id="btnPersonalized">
+                            <input type="radio" name="orderType" value="personalized" checked>
+                            <div class="card-content">
+                                <i data-lucide="pen-tool" class="card-icon"></i>
+                                <h3>Персонализирана</h3>
+                                <p>Изцяло нова идея, нарисувана специално за вас по ваше описание.</p>
+                                <span class="price-tag">Старт</span>
+                            </div>
+                        </label>
+
+                        <a href="templates.html" class="selection-card-link">
+                            <div class="card-content">
+                                <i data-lucide="image" class="card-icon"></i>
+                                <h3>Готов Фон</h3>
+                                <p>Изберете от нашата галерия с готови тематични фонове (Свети Валентин и др.)</p>
+                                <span class="price-tag">Разгледай</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="nav-buttons">
+                        <button type="button" class="btn btn-primary next-step">Напред <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Step 1: Product Selection -->
+                <div class="form-step" id="step1">
+                    <h2 class="step-title">Изберете вид на продукта</h2>
+                    <p class="step-desc">Как искате да получите вашата карикатура?</p>
+
+                    <div class="selection-grid">
+                        <label class="selection-card">
+                            <input type="radio" name="productType" value="digital" checked>
+                            <div class="card-content">
+                                <i data-lucide="file-image" class="card-icon"></i>
+                                <h3>Само Дигитален Файл</h3>
+                                <p>Висока резолюция, перфектен за социални мрежи или самостоятелен печат.</p>
+                                <span class="price-tag">от 40 лв.</span>
+                            </div>
+                        </label>
+
+                        <label class="selection-card">
+                            <input type="radio" name="productType" value="frame">
+                            <div class="card-content">
+                                <i data-lucide="frame" class="card-icon"></i>
+                                <h3>Рамкирана Карикатура</h3>
+                                <p>Готова за подарък! Принтирана на фотохартия и поставена в стилна рамка.</p>
+                                <span class="price-tag">от 65 лв.</span>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="nav-buttons">
+                        <button type="button" class="btn btn-outline prev-step">Назад</button>
+                        <button type="button" class="btn btn-primary next-step">Напред <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Details (People, Size) -->
+                <div class="form-step" id="step2">
+                    <h2 class="step-title">Детайли за поръчката</h2>
+
+                    <div class="form-group">
+                        <label class="label">Брой лица/домашни любимци</label>
+                        <div class="counter-input">
+                            <button type="button" class="counter-btn" id="decFaces">-</button>
+                            <input type="number" name="facesCount" id="facesCount" value="1" min="1" max="20" readonly>
+                            <button type="button" class="counter-btn" id="incFaces">+</button>
+                        </div>
+                        <p class="input-hint">+20 лв. за всяко допълнително лице</p>
+                    </div>
+
+                    <div class="form-group" id="sizeGroup" style="display:none;">
+                        <label class="label">Размер на принта</label>
+                        <select name="printSize" class="select-input">
+                            <option value="A4">A4 (21x30 см)</option>
+                            <option value="A3">A3 (30x42 см) +15 лв.</option>
+                            <option value="40x50">40x50 см +30 лв.</option>
+                            <option value="50x70">50x70 см (Само за Канава) +50 лв.</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="label">Скорост на изработка</label>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="speed" value="standard" checked>
+                                <span>Стандартна (3-5 дни)</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="speed" value="express">
+                                <span>Експресна (24-48 часа) +20 лв.</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="nav-buttons">
+                        <button type="button" class="btn btn-outline prev-step">Назад</button>
+                        <button type="button" class="btn btn-primary next-step">Напред <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Description -->
+                <div class="form-step" id="step3">
+                    <h2 class="step-title">Опишете идеята си</h2>
+                    <p class="step-desc">Разкажете ни как си представяте карикатурата. Хобита, професия, облекло, сюжет.
+                    </p>
+
+                    <div class="form-group">
+                        <label class="label">Описание на сюжета</label>
+                        <textarea name="description" class="text-area"
+                            placeholder="Например: Искам да са на плажа, той да държи бира, а тя да чете книга. Той обича футбол..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="label">Имате ли специален текст/послание?</label>
+                        <input type="text" name="message" class="text-input"
+                            placeholder="Напр: Честит Рожден Ден, Иван!">
+                    </div>
+
+                    <div class="nav-buttons">
+                        <button type="button" class="btn btn-outline prev-step">Назад</button>
+                        <button type="button" class="btn btn-primary next-step">Напред <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Step 4: Uploads -->
+                <div class="form-step" id="step4">
+                    <h2 class="step-title">Качете Снимки</h2>
+                    <p class="step-desc">Моля качете ясни снимки на лицата, които ще рисуваме.</p>
+
+                    <div class="upload-area" id="dropZone">
+                        <i data-lucide="upload-cloud" class="upload-icon"></i>
+                        <p>Дръпнете снимки тук или кликнете за избор</p>
+                        <input type="file" multiple accept="image/*" id="fileInput" hidden>
+                    </div>
+
+                    <div class="file-list" id="fileList">
+                        <!-- Preview of uploaded files will appear here -->
+                    </div>
+
+                    <div class="nav-buttons">
+                        <button type="button" class="btn btn-outline prev-step">Назад</button>
+                        <button type="button" class="btn btn-primary next-step">Към Финализиране <i
+                                data-lucide="arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Step 5: Review & Contact -->
+                <div class="form-step" id="step5">
+                    <h2 class="step-title">Данни за доставка</h2>
+
+                    <div class="review-panel">
+                        <h3>Вашата Поръчка:</h3>
+                        <ul id="orderSummary" class="order-summary-list">
+                            <li>Продукт: <span id="summaryProduct">Дигитален</span></li>
+                            <li>Лица: <span id="summaryFaces">1</span></li>
+                            <li>Крайна цена: <span id="summaryPrice" class="highlight-price">40 лв.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-form-grid">
+                        <div class="form-group">
+                            <label class="label">Име и Фамилия</label>
+                            <input type="text" name="fullName" class="text-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="label">Телефон</label>
+                            <input type="tel" name="phone" class="text-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="label">Email</label>
+                            <input type="email" name="email" class="text-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="label">Адрес за доставка (Еконт/Спиди или точен адрес)</label>
+                            <textarea name="address" class="text-area-small" required></textarea>
+                        </div>
+                        <div class="form-group checkbox-group"
+                            style="grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; margin-top: 10px;">
+                            <input type="checkbox" name="newsletter" id="newsletter" checked
+                                style="width: 20px; height: 20px; cursor: pointer;">
+                            <label for="newsletter"
+                                style="cursor: pointer; font-size: 0.9rem; color: var(--gray);">Искам да получавам
+                                специални оферти и новини по email.</label>
+                        </div>
+                    </div>
+
+                    <div class="nav-buttons">
+                        <button type="button" class="btn btn-outline prev-step">Назад</button>
+                        <button type="submit" class="btn btn-success btn-lg">Поръчай Сега!</button>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
